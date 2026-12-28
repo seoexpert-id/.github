@@ -9,6 +9,13 @@
   <img src="https://raw.githubusercontent.com/seoexpert-id/.github/main/profile/images/steps-light.png" alt="How it works. 1, Find: Search Console, Bing and Analytics data show which page needs work. 2, Propose: a better title, text or link arrives as a card, with the reason. 3, Approve: you compare old and new, and nothing changes on the site before that. 4, Measure: clicks before and after tell you whether it worked." width="846">
 </picture></p>
 
+<p><a href="https://www.youtube.com/watch?v=nyF5fjahNa8"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seoexpert-id/.github/main/profile/images/tour-phone-dark.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/seoexpert-id/.github/main/profile/images/tour-phone-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seoexpert-id/.github/main/profile/images/tour-dark.png">
+  <img src="https://raw.githubusercontent.com/seoexpert-id/.github/main/profile/images/tour-light.png" alt="Watch SEO Engine at work: an 80-second video on YouTube, from your search data to a change you approve, and how that change performed." width="846">
+</picture></a></p>
+
 ## Connect Your Site
 
 <table>
